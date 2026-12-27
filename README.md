@@ -1,1 +1,1 @@
-# hackathons-competitions-certificates
+# Certificates
