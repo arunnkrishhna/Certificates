@@ -11,7 +11,7 @@ A centralized collection of my certificates from **Hackathons**, **Courses**, **
 ---
 
 ## Courses
-- [Digital Edge 101 (S2) — VLSI Course](./courses/Digital%20Edge%20101-s2-Course/Certificate.pdf)
+- [Digital Edge 101 S2](./courses/Digital%20Edge%20101-s2-Course/Certificate.pdf)
 - [MATLAB Beginner Course](./courses/Matlab-beginner-Course/certificate.pdf)
 - [Simulink Beginner Course](./courses/Simulink-beginner-Course/certificate.pdf)
 
@@ -21,10 +21,7 @@ A centralized collection of my certificates from **Hackathons**, **Courses**, **
 - [Conscientia '25 (IIST Trivandrum) — Rocketry Workshop](./workshops/Conscientia%2025-IIST%20Tvm-Rocketry%20Workshop/certificate.jpg)
 - [NxtWave — AI for Students Workshop](./workshops/NxtWave-AI%20for%20Students-Workshop/Certificate.png)
 - [Petrichor '25 (IIT Palakkad) — PCB Design Workshop](./workshops/Petrichor%2025,IIT%20Pkd-PCB%20Design%20Workshop/certificate.jpg)
-- **Tathva '25 (NIT Calicut) — Workshops**
-  - [Engine Management](./workshops/Tathva%2025,Nit%20Calicut-Workshops/EngineManagement.pdf)
-  - [GenAI](./workshops/Tathva%2025,Nit%20Calicut-Workshops/GenAi.pdf)
-  - [Graphic Design](./workshops/Tathva%2025,Nit%20Calicut-Workshops/GraphicDesign.pdf)
+- [Tathva '25 (NIT Calicut) — Workshops (Engine Management, GenAI, Graphic Design)](./workshops/Tathva%2025,Nit%20Calicut-Workshops/)
 - [VaultofCodes — Cybersecurity Workshop](./workshops/VaultofCodes-Cybersecurity-Workshop/certificate.jpg)
 
 ---
