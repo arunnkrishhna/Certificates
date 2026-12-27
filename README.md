@@ -5,33 +5,29 @@ A centralized collection of my certificates from **Hackathons**, **Courses**, **
 ---
 
 ## Hackathons
-- [Hardware Hustle 26-Hardware Hackathon](./Hackathons/certificate1.pdf)
-- [Candela-INtium 26-Hardware HAckathon](./Hackathons/certificate2.pdf)
+- [Hardware Hustle — Hardware Hackathon (3rd Prize)](./Hackathons/Hardware%20Hustle-Hardware%20Hackathon/Certificate-3rdprize.PNG)
+- [Intium '26 — Hardware Hackathon (3rd Prize)](./Hackathons/intium-26-Hardware%20Hackathon/third%20Prize.jpg)
 
 ---
 
 ## Courses
-- [Certificate 1 Name](./Courses/certificate1.pdf)
-- [Certificate 2 Name](./Courses/certificate2.pdf)
-- [Certificate 3 Name](./Courses/certificate3.pdf)
-- [Certificate 4 Name](./Courses/certificate4.pdf)
-- [Certificate 5 Name](./Courses/certificate5.pdf)
+- [Digital Edge 101 (S2) — VLSI Course](./courses/Digital%20Edge%20101-s2-Course/Certificate.pdf)
+- [MATLAB Beginner Course](./courses/Matlab-beginner-Course/certificate.pdf)
+- [Simulink Beginner Course](./courses/Simulink-beginner-Course/certificate.pdf)
 
 ---
 
 ## Workshops
-- [Certificate 1 Name](./Workshops/certificate1.pdf)
-- [Certificate 2 Name](./Workshops/certificate2.pdf)
-- [Certificate 3 Name](./Workshops/certificate3.pdf)
-- [Certificate 4 Name](./Workshops/certificate4.pdf)
-- [Certificate 5 Name](./Workshops/certificate5.pdf)
+- [Conscientia '25 (IIST Trivandrum) — Rocketry Workshop](./workshops/Conscientia%2025-IIST%20Tvm-Rocketry%20Workshop/certificate.jpg)
+- [NxtWave — AI for Students Workshop](./workshops/NxtWave-AI%20for%20Students-Workshop/Certificate.png)
+- [Petrichor '25 (IIT Palakkad) — PCB Design Workshop](./workshops/Petrichor%2025,IIT%20Pkd-PCB%20Design%20Workshop/certificate.jpg)
+- **Tathva '25 (NIT Calicut) — Workshops**
+  - [Engine Management](./workshops/Tathva%2025,Nit%20Calicut-Workshops/EngineManagement.pdf)
+  - [GenAI](./workshops/Tathva%2025,Nit%20Calicut-Workshops/GenAi.pdf)
+  - [Graphic Design](./workshops/Tathva%2025,Nit%20Calicut-Workshops/GraphicDesign.pdf)
+- [VaultofCodes — Cybersecurity Workshop](./workshops/VaultofCodes-Cybersecurity-Workshop/certificate.jpg)
 
 ---
 
 ## Competitions
-- [Certificate 1 Name](./Competitions/certificate1.pdf)
-- [Certificate 2 Name](./Competitions/certificate2.pdf)
-- [Certificate 3 Name](./Competitions/certificate3.pdf)
-- [Certificate 4 Name](./Competitions/certificate4.pdf)
-- [Certificate 5 Name](./Competitions/certificate5.pdf)
-
+...
