@@ -5,11 +5,8 @@ A centralized collection of my certificates from **Hackathons**, **Courses**, **
 ---
 
 ## Hackathons
-- [Certificate 1 Name](./Hackathons/certificate1.pdf)
-- [Certificate 2 Name](./Hackathons/certificate2.pdf)
-- [Certificate 3 Name](./Hackathons/certificate3.pdf)
-- [Certificate 4 Name](./Hackathons/certificate4.pdf)
-- [Certificate 5 Name](./Hackathons/certificate5.pdf)
+- [Hardware Hustle 26-Hardware Hackathon](./Hackathons/certificate1.pdf)
+- [Candela-INtium 26-Hardware HAckathon](./Hackathons/certificate2.pdf)
 
 ---
 
